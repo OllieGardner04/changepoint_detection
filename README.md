@@ -8,6 +8,6 @@ Data is generated from an underlying function $f(x; \boldsymbol{\gamma}, \boldsy
 
 This repository contains algorithms for estimating different pieces of information based on what is known
 
-| Algorithm | Known                | Estimated                                    |
-| --------- | -------------------- | -------------------------------------------- |
-| thetaLoc  | $n_{\theta}$, $f(x)$ | $\boldsymbol{\gamma}$, $\boldsymbol{\theta}$ |
+| Algorithm   | Known                | Estimated                                    |
+| ----------- | -------------------- | -------------------------------------------- |
+| `thetaLoc`  | $n_{\theta}$, $f(x)$ | $\boldsymbol{\gamma}$, $\boldsymbol{\theta}$ |
