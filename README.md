@@ -1,4 +1,4 @@
-# Likelihood changepoint detection 
+# Changepoint detection 
 
 Various methods of changepoint detection. 
 
