@@ -1,9 +1,13 @@
 import numpy  as np
 import pandas as pd
 
-from stepDetect import stepDetect
+from stepDetect import thetaLoc
 
 def constantsExample():
+    """
+    This is an example where simulated data has a constant mean between changepoints
+    This method highlights a current issue with the method, as it does not always work perfectly
+    """
     x = np.arange(0, 1000)
 
     y = np.zeros_like(x, dtype = np.float64)
@@ -27,7 +31,7 @@ def constantsExample():
 
     y += np.random.normal(0, sigma, size = len(x))
 
-    s = stepDetect(x, y, [g0, g1, g2, g3, g4], 5)
+    s = thetaLoc(x, y, [g0, g1, g2, g3, g4], 5)
 
     res = s.fit()
 
