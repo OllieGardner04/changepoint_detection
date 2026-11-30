@@ -6,9 +6,11 @@ import matplotlib.pyplot as plt
 from scipy.optimize import differential_evolution
 
 #Class for step detection
-class stepDetect:
+class thetaLoc:
     """
     This class allows for the detection of changes in the response y, indexed by a covariate x.
+    The underlying functional form within each segment is known, meaning the number of changepoints is known.
+    Parameters within the functional forms are estimated, changepoint locations are estimated, and the standard deviation of noise is estimated
     
     """
     
